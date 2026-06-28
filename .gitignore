@@ -1,0 +1,14 @@
+# Python & VSCode
+__pycache__/
+.venv/
+env/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Data
+netflix_titles.csv
+
+# IDE
+.vscode/
